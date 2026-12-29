@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    margin: 0 auto;
+    width: 30%;
+    height: 30%;
+    border: 2px solid black;
+    border-radius:5px;
+    box-shadow: 15px 15px 0px #d58b00;
+    margin-top: 30px;   
+}
+
+.social h1{
+    text-align: center;
+    margin: 40px;
+    padding:10px;
+    height: 20px;
+}
+.social p{
+    font-size: bold;
+    text-align: center;
+
+}    
+.social img{
+    width:480px;
+    height:372px;
+   
+}
+@media (max-width: 500px){
+    .social{
+        font-size: 35px;
+    }
+    social-img{
+        width: 85px;
+        padding: 20px;
+    }
+}

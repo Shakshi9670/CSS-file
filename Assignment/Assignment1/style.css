@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #dff5fc;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+    font-family: Arial, sans-serif;
+}
+
+/* Main Card */
+.card {
+    width: 400px;
+    padding: 30px;
+    margin: 50px auto;
+    background-color: white;
+    border: 3px solid #263d5b;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #45c5e8;
+    text-align: center;
+
+}
+
+.photo{
+    height: 150px;
+    width: 140px;
+    border-radius: 50%;
+    justify-content: center;
+    border: 2px solid black;
+}
+
+/* Name */
+h1 {
+    font-size: 40px;
+    color: #1b304d;
+    margin-top: 12px;
+}
+
+/* College Student */
+h2 {
+    font-size: 24px;
+    color: #159fe3;
+    font-weight: normal;
+    margin-top: 25px;
+}
+
+/* Location */
+.location,
+.contact {
+    font-size: 18px;
+    color: #263b56;
+    margin-bottom: 18px;
+    overflow-wrap: anywhere;
+}
+
+
+
+/* About */
+.about {
+    font-size: 22px;
+    color: black;
+    line-height: 1.5;
+    margin-top: 30px;
+}
+
+/* Social Media */
+.social {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+/* Social Images */
+.social img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+/* Mobile Screen */
+@media (max-width: 480px) {
+    .card {
+        width: 100%;
+    }
+}
