@@ -1,43 +1,126 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-body{
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    font-family: Georgia, serif;
+}
+
+.social-card {
+    width: 90%;
+    max-width: 700px;
+    padding: 50px;
+    border: 2px solid black;
+    border-radius: 65px;
+    box-shadow: 7px 10px 0 darkblue;
+    background-color: white;
+}
+
+h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 27px;
+    line-height: 1.3;
+    margin-bottom: 35px;
+}
+
+.social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.social-links a {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    height: 110px;
+    border-radius: 15px;
+    text-decoration: none;
+    color: white;
+    font-size: 35px;
+}
+
+.social-links img {
+    width: 75px;
+    height: 75px;
+    padding: 8px;
+    background-color: white;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+.facebook {
+    background-color: #2016b5;
+}
+
+.facebook img {
+    background-color: #1877f2;
+    border-radius: 50%;
+}
+
+.twitter {
+    background-color: #625ce9;
+}
+
+.twitter img {
+    background-color: black;
+}
+
+.instagram {
+    background-color: #ed6427;
+}
+
+.linkedin {
+    background-color: #08649b;
+}
+
+@media (max-width: 500px) {
+    .social-card {
+        padding: 25px;
+        border-radius: 40px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    p {
+        font-size: 19px;
+    }
+
+    .social-links a {
+        height: 75px;
+        font-size: 23px;
+        gap: 12px;
+        padding: 10px;
+    }
+
+    .social-links img {
+        width: 50px;
+        height: 50px;
+    }
+}
+.linkedin-icon {
+    width: 75px;
+    height: 75px;
+    background: white;
+    color: #0A66C2;
+    border-radius: 5px;
+    display: flex;
     align-items: center;
     justify-content: center;
-    display: flex;
-    margin: 0 auto;
-    width: 30%;
-    height: 30%;
-    border: 2px solid black;
-    border-radius:5px;
-    box-shadow: 15px 15px 0px #d58b00;
-    margin-top: 30px;   
-}
-
-.social h1{
-    text-align: center;
-    margin: 40px;
-    padding:10px;
-    height: 20px;
-}
-.social p{
-    font-size: bold;
-    text-align: center;
-
-}    
-.social img{
-    width:380px;
-    height:300px;
-   
-}
-@media (max-width: 500px){
-    .social{
-        font-size: 35px;
-    }
-    social-img{
-        width: 85px;
-        padding: 20px;
-    }
+    font-size: 55px;
+    font-weight: bold;
 }
